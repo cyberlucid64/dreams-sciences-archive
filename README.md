@@ -1,3 +1,4 @@
+(Will be released between somewhere 2027 spring-winter, for now I don't see a reason to hurry)
 # Dream Sciences Archive
 
 **A research archive for engineering better dreams — especially lucid dreams that feel coherent, embodied, vivid, stable, controllable, and genuinely lived-in.**
